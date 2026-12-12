@@ -30,9 +30,8 @@ See [kt3-format](https://github.com/KEITO00/kt3-format) for details.
 
 | Type | Extensions |
 |---|---|
-| Audio | mp3, ogg, opus, wav, m4a |
-| Video | mp4, webm, mov, mkv, avi, m4v |
-| KT files | kt3, kt4 |
+| Audio | mp3, ogg, opus, wav, m4a, kt3 |
+| Video | mp4, webm, mov, mkv, avi, m4v, kt4 |
 | Work in progress | ktp |
 | Lyrics | lrc, txt |
 | Thumbnail | png, jpg, webp, gif, bmp |
@@ -85,9 +84,8 @@ at the bottom left of the app.
 
 | 種類 | 拡張子 |
 |---|---|
-| 音声 | mp3、ogg、opus、wav、m4a |
-| 動画 | mp4、webm、mov、mkv、avi、m4v |
-| KT ファイル | kt3、kt4 |
+| 音声 | mp3、ogg、opus、wav、m4a、kt3 |
+| 動画 | mp4、webm、mov、mkv、avi、m4v、kt4 |
 | 編集中のファイル | ktp |
 | 歌詞 | lrc、txt |
 | サムネイル | png、jpg、webp、gif、bmp |
