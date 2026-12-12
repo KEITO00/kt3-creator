@@ -10,16 +10,16 @@ App for making `.kt3` / `.kt4` files for [KT3 Player](https://github.com/KEITO00
 
 - Opens audio, video, `.kt3` and `.kt4` files (drag and drop works)
 - Loop points: set by hand, fine adjustment, automatic search, and fitting the end to the start
-- Lyrics, up to two lines, with timing tools. Imports LRC and text
+- Lyrics (up to two lines): timing adjustment, importing LRC and text
 - BPM detection, beat grid, meter changes, chorus sections, spark cue times
 - Vocal and instrumental tracks
 - Thumbnail
 - Trimming of audio and video
 - Editing: cut, copy, paste, delete, fades, volume, and joining other audio or video
 - Video preview
-- Exported files can be opened and edited again
-- Work in progress can be saved as a `.ktp` file, which contains all the media
-  - Double-click it to continue in KT3 Creator
+- Exported files can be opened and edited again.
+- Work in progress can be saved as a `.ktp` file, which contains all the media.
+  - Double-click it to continue in KT3 Creator.
 - Batch conversion: select several `.ktp` files and export them all to `.kt3` / `.kt4`
   - The files are saved in the folder you choose, with the same names as the `.ktp` files.
 
@@ -42,7 +42,7 @@ Download `KT3 Creator_x.x.x_x64-setup.exe` from
 [Releases](https://github.com/KEITO00/kt3-creator/releases) and run it.
 
 - Windows 10 / 11 (64-bit)
-- The app checks for new versions on startup
+- The app checks for new versions on startup.
 
 If Windows shows "Windows protected your PC", select "More info" and then "Run anyway".
 
@@ -64,7 +64,7 @@ at the bottom left of the app.
 
 - 音声・動画・`.kt3`・`.kt4` の読み込み（ドラッグ＆ドロップにも対応）
 - ループ位置：手動での設定、微調整、候補の自動検索、開始位置に合わせた終了位置の調整
-- 歌詞（2 行まで）。タイミングの調整機能付き。LRC とテキストの読み込みに対応
+- 歌詞（2 行まで）：タイミングの調整、LRC とテキストの読み込み
 - BPM の検出、拍の位置、拍子の変化、サビの区間、火花のタイミング
 - ボーカルとインストの音声
 - サムネイル
@@ -73,7 +73,7 @@ at the bottom left of the app.
 - 動画のプレビュー
 - 書き出したファイルの再編集
 - 編集中の状態を、素材を含めて `.ktp` ファイルに保存
-  - ダブルクリックすると KT3 Creator が起動し、続きから編集できます
+  - ダブルクリックすると KT3 Creator が起動し、続きから編集できます。
 - まとめて変換：複数の `.ktp` を選択し、`.kt3`・`.kt4` にまとめて書き出し
   - 選択したフォルダに、`.ktp` と同じ名前で保存します。
 
@@ -96,7 +96,7 @@ at the bottom left of the app.
 `KT3 Creator_x.x.x_x64-setup.exe` をダウンロードして実行してください。
 
 - Windows 10 / 11（64bit）
-- 起動時に新しいバージョンを確認します
+- 起動時に新しいバージョンを確認します。
 
 「Windows によって PC が保護されました」と表示された場合は、「詳細情報」→「実行」を選択してください。
 
